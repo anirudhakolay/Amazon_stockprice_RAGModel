@@ -1,0 +1,4 @@
+.venv/
+chroma_db_amazon_rag_bot/
+db_timestamp.txt
+__pycache__/
